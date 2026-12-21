@@ -1,0 +1,53 @@
+# Site settings. Edit freely; run `python3 build.py` afterwards.
+
+name = "Martin Haslberger"
+
+# Round icon buttons on the home page (leave a value empty to hide it)
+[links]
+linkedin = "https://www.linkedin.com/in/martinhaslberger/"
+orcid = "https://orcid.org/0000-0002-8067-2856"
+github = "https://github.com/martinhaslberger"
+scholar = ""   # Google Scholar profile URL
+
+# Menu (top right): label = page file in content/ (without .md).
+# "Blog" is only shown once content/blog/ contains a post.
+[menu]
+Publications = "publications"
+Projects = "projects"
+Blog = "blog"
+CV = "cv"
+
+[publications]
+orcid = "0000-0002-8067-2856"
+exclude = []   # OpenAlex IDs to hide, e.g. ["W1234567890"]
+show_filters = false   # set to true to show the topic filter above the list
+
+# Topic filter on the publications page: key = label
+[publications.tags]
+rwe = "Real-world evidence"
+derm = "Dermatology"
+meta = "Meta-research"
+synthesis = "Evidence synthesis"
+econ = "Health economics"
+
+# Fixed tags per DOI. New publications are tagged by the keyword rules below.
+[publications.tagged]
+"10.1371/journal.pmed.1004306" = ["meta"]
+"10.1136/bmjopen-2022-069553" = ["meta"]
+"10.1017/cts.2023.590" = ["meta"]
+"10.1111/bcp.15503" = ["meta"]
+"10.1186/s41512-022-00119-9" = ["synthesis", "econ"]
+"10.21203/rs.3.rs-1653645/v1" = ["synthesis", "econ"]
+"10.17605/osf.io/cneuq" = ["rwe", "derm"]
+
+# Keyword rules (regular expressions, matched in title + abstract)
+[publications.rules]
+rwe = "real-world|claims data|registry|cohort|electronic health record|trinetx|routine(ly collected)? data|pharmacoepidem"
+derm = "dermat|skin|psoria|atopic|eczema|lichen|zoster|urticaria|acne|melanoma|hidradenitis"
+meta = "meta-research|trial registration|registered|reporting|transparen|outcome switching|publication bias|research integrity"
+synthesis = "systematic review|meta-analys|scoping review|mapping review|umbrella review"
+econ = "cost|economic|spending"
+
+# Short notes shown next to a publication (by DOI)
+[publications.notes]
+"10.1371/journal.pmed.1004306" = "shared first authorship"
