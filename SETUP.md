@@ -60,20 +60,21 @@ In `config.toml` unter `[publications]`:
 - `tagged` – Tags fest per DOI; neue Publikationen bekommen Tags über die Stichwörter in `rules`
 - `notes` – Zusätze wie „shared first authorship“
 
-## Veröffentlichen (wenn die Inhalte fertig sind)
+## Änderungen veröffentlichen
 
-1. Auf GitHub ein **öffentliches**, leeres Repository `martinhaslberger.github.io` anlegen.
-2. Hochladen – ein einziger, sauberer erster Commit:
-   ```bash
-   git init -b main && git add . && git commit -m "Initial website"
-   git remote add origin https://github.com/martinhaslberger/martinhaslberger.github.io.git
-   git push -u origin main
-   ```
-3. Repository → Settings → Pages → Source: **GitHub Actions**; danach Actions → „Deploy“ → „Run workflow“.
-4. Optional: Settings → Secrets → Actions: `OPENALEX_MAILTO`, `OPENALEX_API_KEY`.
+Die Seite ist live unter https://martinhaslberger.github.io (Repository `martinhaslberger/martinhaslberger.github.io`).
+Für jede Änderung: Datei bearbeiten → committen → pushen:
 
-Danach genügt für jede Änderung: Datei bearbeiten → committen → pushen. GitHub baut die Seite
-selbst (bei jedem Push und jeden Montag, dann mit aktuellen Publikationen).
+```bash
+git add -A && git commit -m "Update CV" && git push
+```
+
+GitHub baut die Seite selbst (bei jedem Push und jeden Montag, dann mit aktuellen Publikationen).
+Manuell anstoßen: Actions → „Deploy“ → „Run workflow“.
+
+Optional: Settings → Secrets → Actions: `OPENALEX_MAILTO`, `OPENALEX_API_KEY`.
+
+Hinweis: Das Repository nutzt das SHA-256-Format; deshalb holt der Workflow den Code mit `git` statt mit `actions/checkout`.
 
 ## Services-Seite (vorerst offline)
 
