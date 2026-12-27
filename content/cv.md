@@ -22,7 +22,7 @@ A full CV is available on request.
 | since 2022 | **Medicine (Staatsexamen)**<br>Ludwig-Maximilians-Universität München |
 | 2026 | **Dr. rer. medic.**<br>Charité – Universitätsmedizin Berlin<br><span class="muted">Thesis: Enhancing Clinical Trial Transparency: From Preclinical Efficacy Assessment to Clinical Outcome Stability</span> |
 | 2020 | **M.Sc. Pharmaceutical Sciences**<br>University of Freiburg<br><span class="muted">Specialisation Drug Discovery and Delivery; thesis on predicting hepatotoxicity from gene expression profiles</span> |
-| 2018 | **B.Sc. Pharmaceutical Sciences**<br>University of Freiburg<br><span class="muted">Thesis on RNA-seq analysis of differential gene expression in leukaemia cells (pharmaceutical bioinformatics)</span> |
+| 2018 | **B.Sc. Pharmaceutical Sciences**<br>University of Freiburg<br><span class="muted">Thesis on RNA-seq analysis of differential gene expression in CLL cells</span> |
 
 ## Research stays abroad
 
