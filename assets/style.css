@@ -81,10 +81,14 @@ main > table, main > .entries { grid-column: 1 / -1; }
 /* Home: round photo in the label column */
 .intro { display: contents; }
 .intro img { grid-column: 1; grid-row: 1 / span 3; width: 160px; height: 160px; border-radius: 50%; object-fit: cover; }
-.intro div { grid-column: 2; margin-bottom: 28px; }
+.intro > div { grid-column: 2; margin-bottom: 28px; }
 .intro p { margin: 6px 0 0; }
 .intro .subtitle, .intro .tagline { color: var(--muted); }
-.links { display: flex; flex-wrap: wrap; gap: 0 20px; }
+/* Round icon buttons */
+.icons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
+.icons a { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; color: var(--ink); }
+.icons a:hover { color: var(--accent); border-color: var(--accent); }
+.icons svg { width: 18px; height: 18px; fill: currentColor; }
 
 /* Lists with a year or label on the left: CV and talks (tables), publications (.entries) */
 table { border-collapse: collapse; width: 100%; table-layout: fixed; }

@@ -2,7 +2,7 @@
 
 name = "Martin Haslberger"
 
-# Links under the name on the home page (leave a value empty to hide it)
+# Round icon buttons under the name on the home page (leave a value empty to hide it)
 [links]
 linkedin = "https://www.linkedin.com/in/martinhaslberger/"
 orcid = "https://orcid.org/0000-0002-8067-2856"
