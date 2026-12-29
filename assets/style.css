@@ -74,7 +74,8 @@ footer a { color: var(--muted); }
 table { border-collapse: collapse; width: 100%; table-layout: fixed; }
 thead { display: none; }
 td { vertical-align: top; padding: 12px 0; border-bottom: 1px solid var(--line); }
-td:first-child { width: 175px; padding: 15px 16px 12px 0; color: var(--muted); font-size: .85rem; }
+/* Label column scales with the screen: about 100px on phones, 175px on desktop */
+td:first-child { width: clamp(100px, 24vw, 175px); padding: 15px 12px 12px 0; color: var(--muted); font-size: .85rem; overflow-wrap: break-word; }
 td strong { font-family: var(--serif); font-weight: 600; }
 
 /* Publication filter (pure CSS) */
@@ -94,3 +95,4 @@ article img { max-width: 100%; height: auto; }
 article pre { overflow-x: auto; font-size: .88rem; }
 
 td .muted { font-size: .92rem; }
+@media (max-width: 600px) { td { font-size: .95rem; line-height: 1.5; } td:first-child { padding: 13px 6px 12px 0; font-size: .78rem; } }

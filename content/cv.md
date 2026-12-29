@@ -57,7 +57,7 @@ A full CV is available on request.
 
 | | |
 |---|---|
-| Pharmacoepidemiology | Drug utilisation studies, comparative effectiveness and safety, cohort studies with real-world data, health services research |
+| Pharmaco&shy;epidemiology | Drug utilisation studies, comparative effectiveness and safety, cohort studies with real-world data, health services research |
 | Evidence synthesis | Systematic and mapping reviews, protocol development and registration, bibliometric analyses |
 | Meta-research | Cross-sectional studies of trial registries and publications, trial registration and reporting, outcome switching, research integrity |
 | Statistics | Medical biometry and statistics, clinical prediction models, health economic evaluations |
