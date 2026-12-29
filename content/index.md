@@ -1,7 +1,7 @@
 ---
 title: Dr. Martin Haslberger
 photo: portrait.jpg
-tagline: I study how medicines are used in everyday care and how well and safely they work.
+tagline: 
 description: Martin Haslberger studies how medicines are used in everyday care and how well and safely they work.
 ---
 
