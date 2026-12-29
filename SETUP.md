@@ -11,7 +11,7 @@
 | `content/imprint.md` | Legal notice & privacy |
 | `content/blog/*.md` | Blogbeiträge |
 | `config.toml` | Name, Profil-Links (runde Icons), Menü, ORCID, Publikations-Einstellungen |
-| `assets/` | Bilder, `style.css` (Farben ganz oben) |
+| `assets/` | Bilder, Schriften, `style.css` (Farben und Schriftgrößen oben unter `:root`) |
 
 Alles andere (`build.py`, `template.html`, `.github/`) musst du normalerweise nicht anfassen.
 Der Ordner `site/` wird automatisch erzeugt – dort nichts von Hand ändern.

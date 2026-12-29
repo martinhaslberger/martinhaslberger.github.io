@@ -9,7 +9,7 @@ A full CV is available on request.
 
 | | |
 |---|---|
-| 2025-2026 | **TUM University Hospital & TUM School of Medicine and Health**<br>Postdoctoral Researcher, Department of Dermatology and Allergy<br><span class="muted">Pharmacoepidemiology and health services research with claims, registry and EHR data in chronic skin disease; digital dermatology</span> |
+| 2025–2026 | **TUM University Hospital & TUM School of Medicine and Health**<br>Postdoctoral Researcher, Department of Dermatology and Allergy<br><span class="muted">Pharmacoepidemiology and health services research with claims, registry and EHR data in chronic skin disease; digital dermatology</span> |
 | 2024 | **Temedica GmbH, Munich**<br>Working Student, Strategy<br><span class="muted">Monitoring of regulatory and health policy developments, evaluation of strategic partners and competitors, advice on medical questions</span> |
 | 2020–2023 | **QUEST Center for Responsible Research, Berlin Institute of Health at Charité**<br>Research Fellow<br><span class="muted">Meta-research on registration, reporting and transparency of clinical trials; qualitative and mixed-methods studies; systematic reviews</span> |
 | 2019–2020 | **Pfizer Pharma GmbH, Berlin**<br>Working Student, Marketing Inflammation & Immunology <span class="muted">(2020)</span><br>Intern, Medical Affairs Inflammation & Immunology <span class="muted">(2019–2020)</span> |
