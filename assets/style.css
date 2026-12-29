@@ -85,8 +85,8 @@ main > table, main > .entries { grid-column: 1 / -1; }
 .intro p { margin: 6px 0 0; }
 .intro .subtitle, .intro .tagline { color: var(--muted); }
 /* Round icon buttons */
-.icons { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; }
-.icons a { width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; color: var(--ink); }
+.icons { display: flex; gap: 10px; margin-top: 14px; }
+.icons a { flex: none; width: 40px; height: 40px; border: 1px solid var(--line); border-radius: 50%; display: grid; place-items: center; color: var(--ink); }
 .icons a:hover { color: var(--accent); border-color: var(--accent); }
 .icons svg { width: 18px; height: 18px; fill: currentColor; }
 

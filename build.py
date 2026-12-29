@@ -8,6 +8,7 @@ Needs the "markdown" package once: python3 -m pip install markdown
 """
 
 import datetime
+import hashlib
 import html
 import json
 import os
@@ -27,6 +28,8 @@ CONTENT, ASSETS, OUT = ROOT / "content", ROOT / "assets", ROOT / "site"
 CACHE = ROOT / "publications_cache.json"
 CONFIG = tomllib.loads((ROOT / "config.toml").read_text(encoding="utf-8"))
 TEMPLATE = (ROOT / "template.html").read_text(encoding="utf-8")
+# changes with every edit of style.css, so browsers never combine new pages with an old stylesheet
+CSS_VERSION = hashlib.sha256((ASSETS / "style.css").read_bytes()).hexdigest()[:8]
 
 
 # --- Pages -------------------------------------------------------------------
@@ -60,7 +63,7 @@ def render(meta, content, current, root="", has_blog=False):
     title = name if current == "index" else f"{meta.get('title', '')} – {name}"
     values = {
         "lang": meta.get("lang", "en"), "title": html.escape(title),
-        "description": html.escape(meta.get("description", "")), "root": root,
+        "description": html.escape(meta.get("description", "")), "root": root, "css_version": CSS_VERSION,
         # the home page shows the name as its heading, so the header leaves it out
         "brand": "" if current == "index" else f'<a class="brand" href="{root}index.html">{name}</a>',
         "page": current or "post", "menu": "\n".join(menu), "content": content,
@@ -86,7 +89,7 @@ def icon_links():
             continue
         label, path = ICONS[key]
         out.append(f'<a href="{html.escape(value)}" title="{label}" aria-label="{label}">'
-                   f'<svg viewBox="0 0 24 24" aria-hidden="true"><path d="{path}"/></svg></a>')
+                   f'<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="{path}"/></svg></a>')
     return f'<div class="icons">{"".join(out)}</div>' if out else ""
 
 
