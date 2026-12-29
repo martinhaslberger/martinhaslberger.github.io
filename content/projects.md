@@ -2,9 +2,6 @@
 title: Projects
 ---
 
-How do medicines perform outside of clinical trials, and how trustworthy is the research we rely on to answer that?
-{: .lede }
-
 ## Current projects
 
 ### Pharmacoepidemiology in dermatology
