@@ -13,7 +13,7 @@ A full CV is available on request.
 | 2024 | **Temedica GmbH, Munich**<br>Working Student, Strategy<br><span class="muted">Monitoring of regulatory and health policy developments, evaluation of strategic partners and competitors, advice on medical questions</span> |
 | 2020–2023 | **QUEST Center for Responsible Research, Berlin Institute of Health at Charité**<br>Research Fellow<br><span class="muted">Meta-research on registration, reporting and transparency of clinical trials; qualitative and mixed-methods studies; systematic reviews</span> |
 | 2019–2020 | **Pfizer Pharma GmbH, Berlin**<br>Working Student, Marketing Inflammation & Immunology <span class="muted">(2020)</span><br>Intern, Medical Affairs Inflammation & Immunology <span class="muted">(2019–2020)</span> |
-| 2017–2019 | **University of Freiburg**<br>Research Assistant, Institute of Pharmacology <span class="muted">(2019)</span><br><span class="muted">Analysis of single-cell RNA-seq data; molecular biology lab work</span><br>Student Assistant, Institute of Medical Biometry and Statistics <span class="muted">(2017–2019)</span><br><span class="muted">Teaching preparation, literature research and projects on the reporting of clinical prediction models</span> |
+| 2017–2019 | **University of Freiburg**<br>Research Assistant, Institute of Pharmacology <span class="muted">(2019)</span><br><span class="muted">Analysis of single-cell RNA-seq data; molecular biology lab work</span><br>Student Assistant, Institute of Medical Biometry and Statistics <span class="muted">(2017–2019)</span><br><span class="muted">Teaching preparation, literature research and metaresearch on clinical prediction models</span> |
 
 ## Education
 
